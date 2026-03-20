@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:newfoundlander-pitch.vercel.app)",
+      "Read(//c//**)",
+      "Bash(npm install:*)"
+    ]
+  }
+}
